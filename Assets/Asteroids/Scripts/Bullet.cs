@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // A bullet. Movement and screen wrapping come from SpaceObject (Template Method).
-//
+
 // PROTOTYPE: we do NOT write the pattern by hand. In Unity it already exists:
 // the Bullet PREFAB is the prototype, and Instantiate(prefab) makes a copy of it.
 // (See BulletFactory.cs, where Instantiate is called.)

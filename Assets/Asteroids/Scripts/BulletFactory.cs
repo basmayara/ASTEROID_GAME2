@@ -1,15 +1,12 @@
 using UnityEngine;
 
-// =====================================================================
+
 // PATTERN: FACTORY METHOD. This is the only place that knows how to obtain a bullet.
 // The Ship and the weapons never call Instantiate themselves.
-//
-// PROTOTYPE (automatic, built into Unity): "prefab" below is the prototype (the model).
-// Object.Instantiate(prefab, ...) is Unity's clone operation. We write nothing by hand.
-//
-// It implements IProjectileSpawner, so weapons depend on the interface, not on this class.
-// Plain C# class: nothing to add in the Inspector.
-// =====================================================================
+
+
+
+
 public class BulletFactory : IProjectileSpawner
 {
     readonly Bullet prefab; // your Bullet prefab = the prototype

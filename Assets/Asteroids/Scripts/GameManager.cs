@@ -40,7 +40,7 @@ public class GameManager : MonoBehaviour
         InputProvider = (IInputProvider)inputSource;
         score = new ScoreManager(new PlayerPrefsScoreStorage()); // dependency injection
 
-        // We create the 4 states once and give them the GameManager (their "context").
+        //  create  4 states once and give them the GameManager (their "context").
         menuState = new MenuState(this);
         playingState = new PlayingState(this);
         pausedState = new PausedState(this);

@@ -1,8 +1,7 @@
 ﻿using UnityEngine;
 
-// =====================================================================
 // PATTERN: STATE
-//
+
 // Problem: before, GameManager.Update had a big "switch (state)" with all the rules.
 // Every new state meant editing that switch (against SOLID O).
 //
@@ -12,7 +11,7 @@
 //   Exit()  : what to do when we LEAVE it
 // The GameManager just keeps "the current state" and calls Tick() on it.
 // The same key (like P) can do different things depending on the state, with no "if".
-// =====================================================================
+
 public interface IGameState
 {
     GameState Id { get; }  // the label, used by the view

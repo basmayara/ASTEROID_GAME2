@@ -1,10 +1,6 @@
 ﻿using UnityEngine;
 
-// =====================================================================
-// ONE class for ALL basic weapons: it is COMPOSED of a WeaponStats (its characteristics).
-// Single shot and triple shot are the same class with different numbers.
-// Each time it fires, it asks the spawner to create (instantiate) its bullets.
-// =====================================================================
+
 public class Weapon : IWeapon
 {
     public const float MuzzleDistance = 0.5f; // bullets start a bit in front of the ship

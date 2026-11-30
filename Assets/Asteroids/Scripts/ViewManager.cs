@@ -1,14 +1,7 @@
 ﻿using UnityEngine;
 
-// =====================================================================
-// The VIEW MANAGER, OUTSIDE of the GameManager (SOLID S).
-//
-// Before: GameManager did the rules AND told the HUD what to display.
-// Now: GameManager only announces events (state, lives, wave, score).
-// This class LISTENS to them and updates the HudView.
-// So the GameManager does not know the UI exists: we can change or remove the UI
-// without touching the game rules (Observer idea).
-// =====================================================================
+
+
 public class ViewManager : MonoBehaviour
 {
     [SerializeField] GameManager game;  // drag the "GameManager" object

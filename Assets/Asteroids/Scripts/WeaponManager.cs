@@ -1,13 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-// =====================================================================
-// The class that MANAGES the weapons: it holds the LIST, the current weapon and the upgrades.
-// Plain C# (no Unity objects), so it is easy to test.
-//
-// SOLID: S (only manages weapons), O (the catalog and the upgrades come from OUTSIDE,
-// so we add weapons without editing this class).
-// =====================================================================
+
 public class WeaponManager
 {
     readonly List<IWeapon> baseWeapons = new List<IWeapon>();            // the list of weapons

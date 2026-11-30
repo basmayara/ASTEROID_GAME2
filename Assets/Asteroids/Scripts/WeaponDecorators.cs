@@ -1,17 +1,17 @@
 ﻿using UnityEngine;
 
-// =====================================================================
+
 // PATTERN: DECORATOR
-//
+
 // Problem: we want to ADD new abilities to a weapon (faster fire, shooting backwards...)
 // without editing the weapon class, and we want to COMBINE them. Making a class for every
 // combination (RapidTripleBackShot...) would explode.
-//
+
 // Solution: a decorator IS an IWeapon and HAS an IWeapon inside ("inner"). It calls the inner
 // weapon and adds something. Decorators can wrap each other like Russian dolls:
 //     new BackShotDecorator( new RapidFireDecorator( new Weapon(stats) ) )
 // The new ability lives only in that object. The original weapon class is not touched.
-// =====================================================================
+
 public abstract class WeaponDecorator : IWeapon
 {
     protected readonly IWeapon inner; // the wrapped weapon
@@ -64,7 +64,7 @@ public class BackShotDecorator : WeaponDecorator
 }
 
 // The list of upgrades, in order. WeaponManager applies them one on top of the other.
-// SOLID O: a new upgrade = a new decorator class + one line here.
+// SOLID o
 public static class WeaponUpgrades
 {
     public static readonly System.Func<IWeapon, IWeapon>[] Default =

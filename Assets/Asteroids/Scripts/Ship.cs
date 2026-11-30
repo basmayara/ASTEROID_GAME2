@@ -1,8 +1,6 @@
 using UnityEngine;
 
-// The ship now has ONE job (SOLID S): its life.
-// invincibility, blinking, dying and respawning. Movement is in ShipMovement,
-// shooting is in WeaponController.
+
 public class Ship : SpaceObject
 {
     [SerializeField] float invincibleTime = 2f; // seconds of protection after respawn

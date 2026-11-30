@@ -27,7 +27,7 @@ public class AsteroidBuilder
         return this;
     }
 
-    // Last step: really create the asteroid.
+    // create the asteroid.
     public Asteroid Build()
     {
         Asteroid asteroid = Object.Instantiate(prefab, position, Quaternion.identity); // Unity's Prototype

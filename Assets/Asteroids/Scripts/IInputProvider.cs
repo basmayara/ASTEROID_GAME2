@@ -1,8 +1,8 @@
-// =====================================================================
+
 // INTERFACE = a contract: WHAT we need from the player, not HOW we get it.
 // SOLID D (Dependency Inversion): ShipMovement, WeaponController and the game states
 // depend on this interface, never on the keyboard.
-// =====================================================================
+
 public interface IInputProvider
 {
     float Rotation { get; }             // -1 left, 0 nothing, +1 right

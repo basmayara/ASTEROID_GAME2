@@ -1,9 +1,9 @@
 ﻿using UnityEngine;
 
-// =====================================================================
+
 // Movement component of the ship (SOLID S): it only turns, thrusts and slows down.
 // It changes the speed of the Ship through the public Velocity property.
-// =====================================================================
+
 [RequireComponent(typeof(Ship))]
 public class ShipMovement : MonoBehaviour
 {

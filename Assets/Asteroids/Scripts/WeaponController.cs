@@ -1,12 +1,7 @@
 ﻿using UnityEngine;
 
-// =====================================================================
-// Shooting component. It is SEPARATE from the Ship (SOLID S).
-//
-// LOOSE COUPLING: it does not know the Ship class, and the Ship does not know it.
-// They only share the same GameObject (position and rotation) and the IInputProvider contract.
-// If you do not want a weapon, just remove this component: the ship still flies.
-// =====================================================================
+
+
 public class WeaponController : MonoBehaviour
 {
     [SerializeField] Bullet bulletPrefab;        // drag the Bullet prefab here (Unity's Prototype)
@@ -27,9 +22,7 @@ public class WeaponController : MonoBehaviour
         sprite = GetComponent<SpriteRenderer>();
     }
 
-    // Unity calls OnEnable every time the object is activated. The ship is hidden when it dies
-    // and shown again when it respawns, so it always restarts with the basic weapon.
-    // The Ship does not need to tell us anything.
+    
     void OnEnable()
     {
         weapons.Reset();
